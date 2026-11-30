@@ -2780,3 +2780,80 @@ h4{
   transform: rotateY(180deg) !important;
   -webkit-transform: rotateY(180deg) !important;
 }
+
+/* V4 — Raffinement editorial, DA originale conservee */
+html{scroll-padding-top:100px}
+:root{--shadow-soft:0 10px 32px rgba(18,41,61,.065)}
+.hero-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,70px)}
+.hero-copy,.hero-art,.intro-grid>*,.work-heading>*,.chapter-heading>*,.feature-project>*{min-width:0}
+.hero h1{font-size:clamp(52px,7.2vw,112px);letter-spacing:-.065em;line-height:.9}
+.hero-statement{color:var(--ink-2);max-width:34ch}
+.hero-eyebrow{box-shadow:none}
+.status-dot{flex-shrink:0}
+.hero-art{min-height:clamp(440px,47vw,650px)}
+.portrait-frame{transform:rotate(.6deg);box-shadow:0 24px 60px rgba(18,41,61,.12)}
+.hero-proof{gap:12px}
+.hero-proof div{padding:10px 0}
+.desktop-nav a{font-size:13px}
+.site-header.scrolled{background:rgba(247,249,252,.94)}
+.section{padding-block:clamp(72px,8vw,116px)}
+.section-marker{margin-bottom:clamp(32px,4vw,54px)}
+.profile-facts{gap:12px;border:0}
+.profile-facts article{border:1px solid var(--line);border-radius:18px;background:var(--paper);min-height:145px;justify-content:center}
+.work-index{gap:10px;border:0;margin-bottom:clamp(48px,7vw,90px)}
+.work-index a{border:1px solid var(--line);border-radius:16px;background:var(--white);min-height:88px}
+.work-index a:focus-visible{background:var(--blue);color:var(--white)}
+.work-index a:focus-visible span{color:var(--white)}
+.project-chapter{padding-bottom:clamp(64px,8vw,110px)}
+.project-chapter+.project-chapter{padding-top:clamp(64px,8vw,100px)}
+.art-image,.art-card-tall .art-image,.art-card-wide .art-image{height:clamp(250px,29vw,390px)}
+.art-copy h4{line-height:1.25}
+.feature-meta{flex-wrap:wrap}
+.zoom-cue{opacity:1;transform:none}
+.lightbox-stage{height:82vh;height:82dvh}
+.lightbox[open]{height:100dvh;overflow:auto}
+.lightbox-close{top:max(16px,env(safe-area-inset-top));right:16px}
+.contact-links strong{overflow-wrap:anywhere;min-width:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.experience-section :focus-visible,.contact-section :focus-visible,.lightbox :focus-visible{outline-color:var(--white)}
+.reveal{transform:translateY(12px);transition-duration:.48s}
+.discipline-marquee:hover .marquee-track,.discipline-marquee:focus-within .marquee-track{animation-play-state:paused}
+@media (hover:none){
+  .art-card:hover,.btn:hover{transform:none}
+  .marquee-track{animation:none;flex-wrap:wrap;width:100%;justify-content:center;padding-inline:16px;gap:10px 14px}
+  .marquee-track>*:nth-child(n+15){display:none}
+}
+@media (max-width:900px){
+  .hero-layout{grid-template-columns:minmax(0,1fr)}
+  .hero h1{font-size:clamp(52px,11vw,100px)}
+  .hero-art{min-height:0;padding:32px 12px}
+  .portrait-frame{width:min(100%,480px)}
+  .mobile-menu:not(.open){visibility:hidden}
+  .mobile-menu{overflow-y:auto;overscroll-behavior:contain}
+  .mobile-menu a{font-size:clamp(24px,5vw,32px)}
+}
+@media (max-width:620px){
+  .container{width:calc(100% - 36px)}
+  .hero h1{font-size:clamp(36px,11.4vw,70px);margin-left:0;letter-spacing:-.055em}
+  .hero{min-height:auto;padding-bottom:36px}
+  .hero-layout{min-height:0;gap:18px}
+  .hero-proof{margin-top:26px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-proof div{padding:4px 0}
+  .hero-art{padding:24px 8px}
+  .portrait-frame{width:min(100%,380px)}
+  .portrait-caption{left:18px;right:18px;bottom:18px;gap:8px;padding:12px}
+  .portrait-caption strong{font-size:11px}
+  .orbit-tag{font-size:8px}
+  .work-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work-index a{min-height:70px;padding:12px}
+  .work-index a:last-child{grid-column:1/-1}
+  .art-image,.art-card-tall .art-image,.art-card-wide .art-image{height:clamp(240px,75vw,330px)}
+  .feature-copy h4{font-size:clamp(29px,8vw,38px)}
+  .photo-feature-copy h4{font-size:clamp(32px,10vw,52px)}
+  .contact-copy h2{font-size:clamp(44px,13vw,76px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none}
+  .marquee-track{animation:none;flex-wrap:wrap;width:100%;justify-content:center;padding-inline:16px}
+  .marquee-track>*:nth-child(n+15){display:none}
+}
