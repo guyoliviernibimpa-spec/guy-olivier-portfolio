@@ -891,3 +891,18 @@ window.addEventListener(
   }
 
 );
+
+
+// Dates civiles à Paris, même si le visiteur se trouve dans un autre fuseau.
+const parisDate = new Intl.DateTimeFormat("sv-SE", {
+  timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit"
+}).format(new Date());
+if (parisDate >= "2027-01-04") {
+  const inProgress = parisDate <= "2027-07-02";
+  document.getElementById("currentRole").textContent = inProgress
+    ? "Paris · Chargé de communication stagiaire chez ScholaVie"
+    : "Paris · Communication digitale et création visuelle";
+  document.getElementById("stageRole").textContent = inProgress
+    ? "Chargé de communication · Stage en cours"
+    : "Chargé de communication · Stage";
+}

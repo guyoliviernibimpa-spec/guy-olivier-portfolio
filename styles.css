@@ -2857,3 +2857,22 @@ html{scroll-padding-top:100px}
   .marquee-track{animation:none;flex-wrap:wrap;width:100%;justify-content:center;padding-inline:16px}
   .marquee-track>*:nth-child(n+15){display:none}
 }
+
+
+.research-next{
+  margin-top:clamp(28px,5vw,64px);
+  border-top:1px solid rgba(255,255,255,.3);
+  padding-top:28px;
+  display:grid;
+  grid-template-columns:1fr 1.4fr;
+  gap:20px;
+}
+.research-next h3{font:800 21px/1.35 var(--display);color:#b9dcfa}
+.research-next p{font-size:17px;line-height:1.6;max-width:65ch}
+.hero-statement strong{display:block}
+@media(max-width:900px){
+  .research-next{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .hero-proof div:last-child{grid-column:1/-1}
+}
